@@ -1,0 +1,8 @@
+feature,lower_bound,upper_bound,outlier_count,outlier_pct
+duration_months,-6.0,42.0,70,0.07
+credit_amount,-2544.625,7882.375,72,0.072
+installment_rate,-1.0,7.0,0,0.0
+residence_since,-1.0,7.0,0,0.0
+age,4.5,64.5,23,0.023
+existing_credits,-0.5,3.5,6,0.006
+num_dependents,1.0,1.0,155,0.155

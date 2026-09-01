@@ -1,0 +1,6 @@
+finding,status,evidence
+Performance stability,PASS,Development vs validation AUC gap = 0.027
+PSI stability,PASS,"PSI = 0.024; thresholds are screening rules, not regulatory cutoffs"
+Data leakage,REVIEWED,Preprocessing is fitted inside sklearn pipelines using development data; validation is held out
+Out-of-time validation,NOT PERFORMED,"Dataset has no time/vintage field, so a true OOT test cannot be claimed"
+Back-testing,NOT PERFORMED,No historical model vintages/realized outcomes over time are available
